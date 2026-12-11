@@ -1,3 +1,24 @@
+# Reflections 
+
+
+What is the point of separating the app into a client and server component (Vue and Express)? Isn't it simpler to just keep everything in a single place?
+
+The point of sepreatting the app into client and server is because the browser can't be trusted. Anything in Vue can be read or changed by the user, so secrets, database access, and permission checks have to live on the server (Express). into client 
+
+How do you think you will use the client/server combination in your final project? Which part will live on the client, and which on the server?
+
+For my final Project the client will handal the deisplaying of already made reviews and the server will hand the comunication to the database for the client to be able to show those reviews
+
+
+
+Do you prefer working with Vue or vanilla (basic) JS, and why?
+
+I think working with VUE has a lot more usable functions for a app but for my persional prefence I think JS is more simple and straight forward and also ive been working with JS longer so I like JS better. 
+
+
+
+
+
 Assignment 6: Adding the Server
 
 In Assignment 5 the Vue app loaded a static animals.json file. Now you'll write an Express server, server.js, that owns the animals and answers requests with JSON, and the Vue app will read everything from it. No database is needed: the server keeps the animals in an array.
@@ -83,7 +104,9 @@ Part B: load the animals (App.vue)
     Delete public/animals.json. The server owns the animals now.
 
 Adopt and Return still change only the browser's copy of the animals; the server doesn't know about them.
-TODO 5: Write your reflections
+
+
+# TODO 5: Write your reflections
 
 Add a section to the top of this README.md file, above the title, titled Reflections. Please, please, please, write this yourself. Do not use AI in any part of it. Answer these questions - an honest attempt at answering is all I'm looking for. Even if you're wrong, I want you to explain your reasoning.
 
